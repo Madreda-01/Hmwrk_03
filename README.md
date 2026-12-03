@@ -1,6 +1,6 @@
 Homework 3:
 Josselin André Jean-Samuel Bernel: josselin.bernel@epfl.ch
-Shajan Ganeshalingam: shajan.ganeshalingamepfl.ch
+Shajan Ganeshalingam: shajan.ganeshalingam@epfl.ch
 Malo François Gilbert Haond: malo.haond@epfl.ch
 Mohamed Reda Madhar: mohamed.madhar@epfl.ch
 
